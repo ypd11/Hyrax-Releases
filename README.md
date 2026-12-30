@@ -8,7 +8,7 @@ The app reads:
 
 `https://raw.githubusercontent.com/ypd11/Hyrax-Releases/main/update.json`
 
-The manifest will be added when the first signed release APK is ready. It uses this format:
+The manifest currently records the app's baseline version. When the first signed release APK is ready, update its version, version code, date, and changelog to the new release. It uses this format:
 
 ```json
 {
