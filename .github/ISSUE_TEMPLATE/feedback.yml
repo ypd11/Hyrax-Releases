@@ -1,7 +1,6 @@
 name: Rate Hyrax & Send Feedback
 description: Leave a rating, share an opinion, suggest an improvement, or report a bug.
 title: "[Feedback] "
-labels: ["feedback"]
 body:
   - type: markdown
     attributes:
