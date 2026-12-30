@@ -4,16 +4,18 @@ Thanks for using Hyrax! Your feedback helps shape future releases.
 
 ## Leave a rating or share your thoughts
 
-[**Open the Hyrax rating and feedback form**](https://github.com/ypd11/Hyrax-Releases/issues/new?template=feedback.yml)
+[**Open the Hyrax rating and feedback form**](https://tally.so/r/GeLB9e)
 
-You can leave a 1–5 star rating, tell us what you like, suggest a feature, or share general feedback.
+You can leave a 1–5 star rating, share general feedback, suggest a feature, or report a bug. You do not need a GitHub account to submit feedback.
 
-## Report a bug
+## What to include
 
-Please use the same form and select **Bug report**. Include the steps that led to the problem and what you expected to happen. If possible, include your Hyrax version and Android version.
+For bug reports, describe what happened and what you expected to happen. If possible, include your Hyrax version and Android version/device. These details are optional in the form.
 
-## A note about privacy
+## Privacy
 
-Feedback is submitted through GitHub Issues. You need a GitHub account to submit it, and submissions may be publicly visible. Please do not include passwords, private keys, personal documents, payment information, or other sensitive information. If you need to contact the developer privately, email **pdyaroy@gmail.com**.
+Feedback is submitted through Tally and stored in the form creator's Tally account. Please do not include passwords, private keys, payment information, personal documents, or other sensitive information. The form does not ask for your name or email address. Tally processes form submissions on behalf of the form creator; see [Tally's Privacy Notice](https://tally.so/help/privacy-policy) and [GDPR information](https://tally.so/help/gdpr).
+
+For privacy questions or a private message to the developer, email **pdyaroy@gmail.com**.
 
 Thank you for helping make Hyrax better.
