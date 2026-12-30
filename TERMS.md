@@ -60,9 +60,11 @@ For an update to install over an existing copy, Android requires it to be signed
 
 ## 7. Feedback
 
-If you submit ratings, suggestions, bug reports, or other feedback through the public GitHub repository, your submission is handled by GitHub and may be publicly visible. Do not include passwords, private keys, payment information, personal documents, or other sensitive information in a public issue. GitHub accounts and submissions are subject to GitHub's own terms and policies.
+If you choose to submit a rating, suggestion, bug report, or other feedback, the app opens a form hosted by Tally. You do not need a GitHub account to use the form. Information you submit is processed by Tally and stored in the form creator's Tally account so Nullstride can review and use it to evaluate, maintain, and improve Hyrax.
 
-You retain ownership of the content you submit. You give Nullstride permission to review and use feedback to evaluate, maintain, and improve Hyrax, without an obligation to implement a suggestion or provide compensation.
+The form does not ask for your name or email address. Do not submit passwords, private keys, payment information, personal documents, or other sensitive information. Tally's processing is subject to its [Privacy Notice](https://tally.so/help/privacy-policy) and [GDPR information](https://tally.so/help/gdpr).
+
+You retain ownership of the content you submit. You give Nullstride permission to review and use feedback to evaluate, maintain, and improve Hyrax, without an obligation to implement a suggestion or provide compensation. For a request to remove feedback you submitted, contact **pdyaroy@gmail.com**.
 
 ## 8. Intellectual property
 
