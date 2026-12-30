@@ -35,3 +35,14 @@ The manifest currently records the app's baseline version. When the first signed
 3. Update `update.json` with the new version, version code, date, changelog, and download URL.
 
 Never publish an APK signed with a different key from the installed app: Android will reject it as an update.
+
+## App policies
+
+- [Privacy Policy](PRIVACY.md)
+- [Terms of Use](TERMS.md)
+
+These documents describe Hyrax's local music library, internet radio, podcast discovery and playback, downloads, and optional online metadata services.
+
+## Rate Hyrax and send feedback
+
+Users can [rate Hyrax, share feedback, suggest features, or report bugs](FEEDBACK.md). Feedback is submitted through GitHub Issues and requires a GitHub account.
