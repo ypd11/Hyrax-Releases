@@ -1,6 +1,6 @@
 # Hyrax release metadata
 
-This public repository contains update metadata and published Android APK releases for Hyrax. The application source remains in the private `MusicPlayerAndroid` repository.
+This public repository contains update metadata and published Android APK releases for Hyrax.
 
 ## Update manifest
 
