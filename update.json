@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "versionCode": 1,
+  "date": "2026-12-29",
+  "changelog": [
+    "Initial Hyrax release."
+  ],
+  "downloadUrl": "https://github.com/ypd11/Hyrax-Releases/releases/latest/download/Hyrax.apk"
+}
