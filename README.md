@@ -45,4 +45,4 @@ These documents describe Hyrax's local music library, internet radio, podcast di
 
 ## Rate Hyrax and send feedback
 
-Users can [rate Hyrax, share feedback, suggest features, or report bugs](FEEDBACK.md). Feedback is submitted through GitHub Issues and requires a GitHub account.
+Users can [rate Hyrax, share feedback, suggest features, or report bugs](FEEDBACK.md) through our public Tally form. A GitHub account is not required.
