@@ -79,7 +79,13 @@ These services may use the query and connection information to return matching m
 
 Hyrax checks the public Hyrax-Releases repository on GitHub for update metadata and downloads release APKs from GitHub when you choose to install an update. GitHub may receive standard connection information such as your IP address and the requested file. Android's package installer handles the installation process.
 
-## 5. Data sharing, advertising, and analytics
+## 5. Ratings and feedback
+
+If you choose to rate Hyrax or send feedback, the app opens a form hosted by **Tally** at https://tally.so/r/GeLB9e. Information you enter in that form, such as your star rating, feedback category, comments, and any optional app/device details, is submitted to Tally and stored in the form creator's Tally account so Nullstride can review it and improve Hyrax.
+
+The form is configured not to ask for your name or email address. Do not include passwords, payment information, private documents, or other sensitive information in feedback. Tally acts as the form service provider and processes submission data on behalf of the form creator. See [Tally's Privacy Notice](https://tally.so/help/privacy-policy) and [Tally's GDPR information](https://tally.so/help/gdpr) for details about its handling of data. You can request that feedback you submitted be deleted by contacting **pdyaroy@gmail.com**.
+
+## 6. Data sharing, advertising, and analytics
 
 Nullstride does not sell your personal information. Hyrax does not send your local music files, playlists, ratings, listening history, or podcast listening progress to a Nullstride-operated account or analytics server.
 
@@ -87,7 +93,7 @@ The current app source does not include an advertising SDK, dedicated analytics 
 
 Information is shared with third parties only as a result of the online feature or resource you choose to use, or as handled by Android and your device's operating system.
 
-## 6. Backups and data retention
+## 7. Backups and data retention
 
 Hyrax stores app data locally. Android backup, device migration, or manufacturer-provided backup services may copy eligible app data depending on your device, Android version, and backup settings. Those services are controlled by their respective providers.
 
@@ -95,21 +101,21 @@ You can remove individual podcast downloads in Hyrax, remove selected music-fold
 
 Third-party providers may retain server logs or requests according to their own policies; Nullstride cannot delete records held by those providers.
 
-## 7. Children's privacy
+## 8. Children's privacy
 
 Hyrax is a general-purpose audio player and is not designed to collect personal information from children. It does not provide child accounts or a child-directed online service.
 
-## 8. Your choices
+## 9. Your choices
 
 You can choose whether to use online radio, podcast discovery and streaming, metadata and lyrics lookups, and update downloads. You can manage Android permissions in system settings and manage app data using the controls described above.
 
 You can also choose not to use a particular third-party service. Some online features will not work without the relevant network connection or provider.
 
-## 9. Changes to this policy
+## 10. Changes to this policy
 
 This policy may be revised when Hyrax's features, integrations, or data practices change. The current version will always be published in this repository. The effective date at the top indicates when this version was last updated.
 
-## 10. Contact
+## 11. Contact
 
 For privacy questions or requests, contact:
 
